@@ -28,11 +28,6 @@ document.querySelectorAll('.em-link').forEach(function (a) {
   a.href = 'mailto:' + addr;
 });
 
-// ── Admin 접근 단축키 (Alt+Shift+A) ──
-document.addEventListener('keydown', function (e) {
-  if (e.altKey && e.shiftKey && e.key === 'A') window.location.href = '/admin.html';
-});
-
 // ── 모바일 Nav 토글 ──
 function toggleNav() {
   var links   = document.getElementById('navLinks');

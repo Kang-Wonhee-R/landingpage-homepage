@@ -1,7 +1,7 @@
 // ── 인증 설정 ──
 // 비밀번호는 SHA-256 해시로만 저장 (평문 저장 금지)
 // 변경: printf '%s' '새비밀번호' | openssl dgst -sha256 -hex | sed 's/.*= //'
-const PASSWORD_HASH = 'd888c432bc0230f6cf5c3c45b6c6597526f5fcb92916ded459f08a50efc37fee';
+const PASSWORD_HASH = 'ad4e9fb15373028f90378de38fd86e0c8d475bb3705efe4330aa89aeeb772b18';
 
 const MAX_ATTEMPTS      = 5;
 const LOCKOUT_MS        = 5 * 60 * 1000; // 5분
